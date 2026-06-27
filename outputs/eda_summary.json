@@ -1,0 +1,17 @@
+{
+    "jumlah_dokumen": 976,
+    "jumlah_atribut": 5,
+    "missing_value": {
+        "review_text": 0,
+        "sentiment_label": 0,
+        "clean_text": 0,
+        "word_count": 0,
+        "clean_word_count": 0
+    },
+    "distribusi_kelas": {
+        "negative": 488,
+        "positive": 488
+    },
+    "rata_rata_panjang_review_kata": 138.67315573770492,
+    "median_panjang_review_kata": 53.0
+}
