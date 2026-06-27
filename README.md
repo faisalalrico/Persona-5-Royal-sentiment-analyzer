@@ -8,7 +8,7 @@ Project ini dibuat untuk UAS mata kuliah Pemrosesan Bahasa Alami / Natural Langu
 Aplikasi ini menggunakan dataset review Steam Persona 5 Royal yang sudah diberi label sentimen **positive** dan **negative**, lalu diproses menggunakan tahapan preprocessing teks, representasi **TF-IDF**, training beberapa model machine learning, evaluasi model, dan implementasi ke UI berbasis **Streamlit**.
 
 <p align="center">
-  <img src="media/logo-take-your-heart.png" alt="Take Your Heart Logo" width="320">
+  <img src="assets/p5r_logo_take_your_heart.png" alt="Take Your Heart Logo" width="320">
 </p>
 
 ---
